@@ -1,0 +1,105 @@
+{
+  "model_name": "Logistic Regression",
+  "features": [
+    "Voltage(pu)",
+    "Frequency(Hz)",
+    "PowerFactor",
+    "ReactivePower(MVAR)",
+    "ActivePower(MW)",
+    "HarmonicTHD(%)",
+    "RampRate(%/s)",
+    "SolarIrr(W/m2)",
+    "WindSpeed(m/s)",
+    "Temperature(C)",
+    "GridImpedance(ohm)",
+    "FaultLevel(kA)",
+    "VoltageFluct(pu)",
+    "FreqDeviation(Hz)",
+    "ReactiveRatio"
+  ],
+  "stats": {
+    "Voltage(pu)": {
+      "min": 0.85,
+      "max": 1.15,
+      "median": 1.0
+    },
+    "Frequency(Hz)": {
+      "min": 49.4,
+      "max": 50.79,
+      "median": 50.0
+    },
+    "PowerFactor": {
+      "min": 0.85,
+      "max": 1.0,
+      "median": 0.95
+    },
+    "ReactivePower(MVAR)": {
+      "min": 0.0,
+      "max": 11.24,
+      "median": 4.92
+    },
+    "ActivePower(MW)": {
+      "min": 5.0,
+      "max": 36.89,
+      "median": 20.0
+    },
+    "HarmonicTHD(%)": {
+      "min": 0.5,
+      "max": 6.29,
+      "median": 2.97
+    },
+    "RampRate(%/s)": {
+      "min": 0.1,
+      "max": 5.43,
+      "median": 2.0549999999999997
+    },
+    "SolarIrr(W/m2)": {
+      "min": 2.08,
+      "max": 999.87,
+      "median": 514.775
+    },
+    "WindSpeed(m/s)": {
+      "min": 0.06,
+      "max": 25.0,
+      "median": 12.765
+    },
+    "Temperature(C)": {
+      "min": -10.0,
+      "max": 39.98,
+      "median": 15.84
+    },
+    "GridImpedance(ohm)": {
+      "min": 0.05,
+      "max": 0.69,
+      "median": 0.3
+    },
+    "FaultLevel(kA)": {
+      "min": 3.0,
+      "max": 20.0,
+      "median": 10.0
+    },
+    "VoltageFluct(pu)": {
+      "min": 0.0,
+      "max": 0.09,
+      "median": 0.03
+    },
+    "FreqDeviation(Hz)": {
+      "min": 0.0,
+      "max": 0.79,
+      "median": 0.13
+    },
+    "ReactiveRatio": {
+      "min": 0.0,
+      "max": 1.39,
+      "median": 0.25
+    }
+  },
+  "metrics": {
+    "Accuracy": 0.845,
+    "Balanced Accuracy": 0.8464285714285714,
+    "Precision (Tidak Stabil)": 0.6986301369863014,
+    "Recall (Tidak Stabil)": 0.85,
+    "F1 Macro": 0.8254062121596125,
+    "ROC AUC": 0.9175595238095238
+  }
+}
